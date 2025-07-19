@@ -1,16 +1,25 @@
 Bienvenido a la wiki de GAIA-Compostadora
 
-# Nombre del Proyecto
+# G.A.I.A.
 
 ## Integrantes
-- Nombre 1
-- Nombre 2
+- Andres Felipe Fernandez Ramirez
+- Juan Diego Granados Bernal
+- Valentina Garzon Pardo
+- Juan David Saavedra Avila
+- Juan Lorenzo Barajas Moya
+- Cristhofer Alejandro Neira Aragón
 
 ## Descripción o Introducción
-Breve descripción del problema y solución.
+Este proyecto tiene como principal propósito enseñar qué es el compostaje, cómo se hace y qué beneficios tiene hacerlo, además de tener un prototipo físico, el cual busca semi automatizar y acelerar el proceso de compostaje. Todo esto con el fin de que se le permita a cualquier persona hacer compostaje y hacer uso de este en el hogar.
+Este proyecto está formado por 3 ejes o herramientas principales:
+* Principalmente el prototipo, el compostador, en el que se hace el proceso de compostaje en diferentes pasos, como lo son: triturar los desechos orgánicos, manejo de estos residuos en el proceso de compostaje (manejo de temperatura, humedad y oxigenación). 
+* Ligado al anterior, la aplicación, con la cual se hace el manejo y registro de las acciones y datos del prototipo. En esta app se hacer la activación y uso de las trituradoras, evidencia de lo datos de los sensores implementados en el prototipo, consulta del manejo de residuos (esto ligado a ChatGPT, se consulta qué se puede hacer con ese desecho).
+* Por último, la página web, la cual tiene como objetivo principal la parte educativa. Es decir, acá se encuentra información sobre el compostaje, tal como: qué es, cómo se hace, recomendaciones, cómo es el proceso para compostar. 
+
 
 ## Palabras Clave
-residuos, IoT, ESP32, sensores, energía, reciclaje
+Residuos, compost, desechos orgánicos, clasificación, IoT, ESP32, sensores, energía, diseño 3D, pcb, automatización.
 
 ## Poster o Brochure
 ![Brochure](../blob/main/docs/brochure.pdf)
