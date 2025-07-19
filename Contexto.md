@@ -18,11 +18,11 @@ El aumento de desechos orgánicos e͏n los vert͏ederos por la poca costumbre de
 Desconocimiento de la población sobre qué tipos de desechos orgánicos son aptos para el compostaje. 
 
 ## Objetivos
--Objetivo general
+*Objetivo general
 
 Desarrollar un aplicativo móvil con inteligencia artificial que permita clasificar residuos alimenticios según su aptitud para el compostaje y automatice el proceso. 
    
--Objetivos específicos}
+*Objetivos específicos}
     
 Reducir la cantidad de desperdicios de alimentos por medio del aplicativo móvil. 
     
