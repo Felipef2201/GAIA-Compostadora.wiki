@@ -3,10 +3,10 @@
 
 
 ## Diagramas tecnológicos
-(Plataformas, sensores, conectividad, etc.)
+<img width="735" height="437" alt="image" src="https://github.com/user-attachments/assets/b4a9a53e-cb44-496c-b9f9-b4f4400a88f6" />
 
 ## Diagrama de flujo general
-![Flujo](../blob/main/docs/diagrama-flujo.png)
+<img width="832" height="437" alt="image" src="https://github.com/user-attachments/assets/bbc2bb99-e97f-4d9a-b85f-4de8314a316b" />
 
 ## Impacto ambiental
 Análisis y propuestas de mitigación
