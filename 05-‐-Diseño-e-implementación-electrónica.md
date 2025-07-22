@@ -14,11 +14,11 @@
 
 ## Fotografías reales
 * PCB fabricada
-<img width="800" height="680" alt="image" src="https://github.com/user-attachments/assets/44f3eb50-9ab0-460e-b9a2-1660e1bc39d9" />
+<img width="400" height="340" alt="image" src="https://github.com/user-attachments/assets/44f3eb50-9ab0-460e-b9a2-1660e1bc39d9" />
 
 * Componentes soldados
 
-<img width="640" height="638" alt="image" src="https://github.com/user-attachments/assets/aabceb38-1f3d-4fd6-b438-32c87753f39c" />
-<img width="630" height="640" alt="image" src="https://github.com/user-attachments/assets/946f0920-4fb7-4d56-b945-d760a6e43473" />
+<img width="320" height="320" alt="image" src="https://github.com/user-attachments/assets/aabceb38-1f3d-4fd6-b438-32c87753f39c" />
+<img width="315" height="320" alt="image" src="https://github.com/user-attachments/assets/946f0920-4fb7-4d56-b945-d760a6e43473" />
 
 * Interconexiones
