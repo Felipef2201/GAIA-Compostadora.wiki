@@ -9,4 +9,26 @@
 <img width="832" height="437" alt="image" src="https://github.com/user-attachments/assets/bbc2bb99-e97f-4d9a-b85f-4de8314a316b" />
 
 ## Impacto ambiental
-Análisis y propuestas de mitigación
+Este proyecto es algo particular en cuanto a su impacto ambiental, ya que tiene varios puntos en este área.
+
+** Impacto ambiental positivo
+* Reduce los desechos orgánicos que llegan a los vertederos o rellenos sanitarios, así disminuyendo emisiones de gases contaminantes de cualquier tipo.
+* Genera abono, sustituyendo fertilizantes químicos que pueden llegar a afectar a las plantas y contaminar el medioambiente.
+* Promueve la educación y el buen manejo en cuanto a los residuos de todo tipo, en especial orgánicos, llegando a impactar en la cultura ciudadana y ambiental de las personas que se relacionen con este proyecto.
+
+** Impacto ambiental negativo
+* Producción y disposición de componentes electrónicos generan residuos electrónicos si no se gestionan adecuadamente.
+* La fabricación del tambor puede llegar a ser muy contaminante si no es reciclado.
+* La madera utilizada como caja debe provenir de fuentes sostenibles.
+* La degradación de las piezas de PLA es lenta, a pesar de ser biodegradable, puede generar microplásticos si no se recicla adecuadamente.
+* La energización puede generar huella de carbono, así sea mínima.
+
+** Propuesta de mitigación ambiental
+* Usar PLA reciclado o biodegradable certificado.
+* Diseñar piezas durables y modulares para fácil reposición.
+* Asegurar que la madera provenga de fuentes sostenibles o reutilizada.
+* Usar aluminio reciclado si es posible.
+* Diseñar para reutilización o reciclaje al final de su vida útil.
+* Diseñar el sistema para que los sensores y ESP32 sean fácilmente reemplazables o actualizables sin desechar todo.
+* Gestionar los residuos electrónicos en puntos autorizados.
+* Diseñar la compostadora para facilitar desmontaje y reciclaje de materiales.
