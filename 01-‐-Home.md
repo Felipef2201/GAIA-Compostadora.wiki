@@ -29,7 +29,7 @@ Este proyecto está formado por 3 ejes o herramientas principales:
 Residuos, compost, desechos orgánicos, clasificación, IoT, ESP32, sensores, energía, diseño 3D, pcb, automatización.
 
 ## Poster o Brochure
-![Brochure](../blob/main/docs/brochure.pdf)
+<img width="1587" height="2245" alt="image" src="https://github.com/user-attachments/assets/84914289-f26f-4258-b8fa-909d6c241935" />
 
 ## Imagen del proyecto (banner)
 ![Banner](../blob/main/docs/banner.png)
