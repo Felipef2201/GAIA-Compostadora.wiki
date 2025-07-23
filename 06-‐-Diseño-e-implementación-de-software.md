@@ -126,7 +126,8 @@ void loop() {
   }
 
 * Código movimiento motor 1
-}
+
+
   // Comandos Bluetooth
   if (SerialBT.available()) {
     String comando = SerialBT.readStringUntil('\n');
@@ -151,6 +152,7 @@ void loop() {
 }
 
 * Código alertas temporizadas
+
   // Alertas temporizadas
   if (!alerta3h && horas >= 3) {
     SerialBT.println("🌡 Cambiar temperatura a 20°C (3h)");
