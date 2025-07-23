@@ -29,4 +29,7 @@ Hubo varios fallos en esta área. Inicialmente se imprimen las piezas que hacen 
 Los soportes de los motores inicialmente se hacen confiando en el diseño tomado de soportes para estos, lo cual fue un error, ya que estos soportes no son de un tamaño óptimo para ingresar los motores. Por lo cual, se debe hacer una impresión extra con diferentes medidas de los soportes.   
 
 ## Aprendizajes
-En términos generales se tienen aprendizajes inmensos, en áreas de: mecánica, eléctrica, electrónica y programación.                                                                                            
+En términos generales se tienen aprendizajes inmensos, en áreas de: mecánica, eléctrica, electrónica y programación.        
+El manejo de tantos diseños y conceptos de mecánica como puede ser el torque y fuerza de torque de un motor, o la importancia de acoplar las diferentes piezas para tener un correcto funcionamiento.
+El diseño de la PCB es algo nuevo, lo cual invita a aprender sobre el funcionamiento de cada componente y la correcta ejecución de estos en un circuito integrado. Esto es algo muy positivo en el acercamiento a lo complejo de la electrónica.         
+El acercamiento a la creación de páginas web y aplicaciones es algo muy interesante, lo cual nos ayuda a tener buenas bases con la creación de este tipo de software, y fortalecer algunas habilidades como el pensamiento crítico y creatividad al crear este tipo de interfaces.                                                                           
