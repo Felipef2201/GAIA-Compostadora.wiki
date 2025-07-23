@@ -11,12 +11,12 @@
 ## Impacto ambiental
 Este proyecto es algo particular en cuanto a su impacto ambiental, ya que tiene varios puntos en este área.
 
-** Impacto ambiental positivo
+### Impacto ambiental positivo
 * Reduce los desechos orgánicos que llegan a los vertederos o rellenos sanitarios, así disminuyendo emisiones de gases contaminantes de cualquier tipo.
 * Genera abono, sustituyendo fertilizantes químicos que pueden llegar a afectar a las plantas y contaminar el medioambiente.
 * Promueve la educación y el buen manejo en cuanto a los residuos de todo tipo, en especial orgánicos, llegando a impactar en la cultura ciudadana y ambiental de las personas que se relacionen con este proyecto.
 
-** Impacto ambiental negativo
+### Impacto ambiental negativo
 * Producción y disposición de componentes electrónicos generan residuos electrónicos si no se gestionan adecuadamente.
 * La fabricación del tambor puede llegar a ser muy contaminante si no es reciclado.
 * La madera utilizada como caja debe provenir de fuentes sostenibles.
