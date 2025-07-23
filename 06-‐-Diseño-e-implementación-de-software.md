@@ -180,7 +180,9 @@ void loop() {
 <img width="823" height="384" alt="image" src="https://github.com/user-attachments/assets/a80ffc1b-2eda-4d29-b3ca-e5a7e917928b" />
 <img width="1090" height="460" alt="image" src="https://github.com/user-attachments/assets/472b1166-724c-48a4-a7e2-09b7acc23cc0" />
 <img width="1090" height="484" alt="image" src="https://github.com/user-attachments/assets/013654cd-d30b-47d7-b1fc-b37c746f14a5" />
+
 * Código Página Web
+
 
 <img width="564" height="393" alt="image" src="https://github.com/user-attachments/assets/1affd849-5be0-45e0-9135-668df1fad0e3" />
 
