@@ -36,4 +36,4 @@ Desarrollar un aplicativo móvil con inteligencia artificial que permita clasifi
 Este proyecto se enfoca en todo público dispuesto a aportar a la reducción de la contaminación y buen manejo de desechos en su hogar. Todo esto ya que el proyecto tiene varios enfoques. Principalmente, el prototipo que es el principal apoyo para el proceso del compostaje, apoyando en la automatización de este proceso. Por otro lado, para las personas que no es fácil acceder a este tipo de herramientas, se busca enseñar con la página web, sobre el proceso de compostaje, que se debe y no hacer. Todo esto con el fin de educar para entender la importancia del aprovechamiento y buen manejo de los residuos orgánicos, entendiendo que esto puede disminuir de gran manera la contaminación causada por la basura de nuestros hogares.
 
 ## Ruta o Cronograma
-<img width="2045" height="1355" alt="image" src="https://github.com/user-attachments/assets/d95420f0-1c07-4c91-aebc-5279463c4a1d" />
+<img width="1845" height="1555" alt="image" src="https://github.com/user-attachments/assets/d95420f0-1c07-4c91-aebc-5279463c4a1d" />
