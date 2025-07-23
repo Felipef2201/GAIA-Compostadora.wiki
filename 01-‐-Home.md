@@ -15,11 +15,7 @@ Bienvenido a la wiki de GAIA-Compostadora
 
 ## Integrantes
 - Andres Felipe Fernandez Ramirez
-- Juan Diego Granados Bernal
-- Valentina Garzon Pardo
-- Juan David Saavedra Avila
-- Juan Lorenzo Barajas Moya
-- Cristhofer Alejandro Neira Aragón
+
 
 ## Descripción o Introducción
 Este proyecto tiene como principal propósito enseñar qué es el compostaje, cómo se hace y qué beneficios tiene hacerlo, además de tener un prototipo físico, el cual busca semi automatizar y acelerar el proceso de compostaje. Todo esto con el fin de que se le permita a cualquier persona hacer compostaje y hacer uso de este en el hogar.
