@@ -18,11 +18,11 @@ El aumento de desechos orgánicos e͏n los vert͏ederos por la poca costumbre de
 Desconocimiento de la población sobre qué tipos de desechos orgánicos son aptos para el compostaje. 
 
 ## Objetivos
-*Objetivo general
+* Objetivo general
 
 Reducir la contaminación generada por el mal manejo de los desechos orgánicos domésticos. 
    
-*Objetivos específicos
+* Objetivos específicos
     
 Reducir la cantidad de desperdicios de alimentos por medio del aplicativo móvil. 
     
