@@ -23,7 +23,7 @@ Este proyecto es algo particular en cuanto a su impacto ambiental, ya que tiene 
 * La degradación de las piezas de PLA es lenta, a pesar de ser biodegradable, puede generar microplásticos si no se recicla adecuadamente.
 * La energización puede generar huella de carbono, así sea mínima.
 
-# Propuesta de mitigación ambiental
+### Propuesta de mitigación ambiental
 * Usar PLA reciclado o biodegradable certificado.
 * Diseñar piezas durables y modulares para fácil reposición.
 * Asegurar que la madera provenga de fuentes sostenibles o reutilizada.
