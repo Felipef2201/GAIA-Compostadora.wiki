@@ -4,7 +4,7 @@
 
 ## Pruebas
 
-### Código configuración inicial
+* Código configuración inicial
 #include <BluetoothSerial.h>
 #include <DHT.h>
 
@@ -27,7 +27,7 @@ BluetoothSerial SerialBT;
 unsigned long tiempoInicio;
 bool alerta3h = false, alerta6h = false, alerta12h = false;
 
-###  Código medición de CO2 aproximado
+* Código medición de CO2 aproximado
 
 // ---------------------------
 // LECTURA DE CO2 ESTIMADO
@@ -45,7 +45,7 @@ float leerMQ135(float temp, float hum) {
   return ppm;
 }
 
-###  Código funciones motores
+* Código funciones motores
 // ---------------------------
 // FUNCIONES DE MOTORES
 // ---------------------------
@@ -64,7 +64,7 @@ void detenerMotor(int in1, int in2) {
   digitalWrite(in2, LOW);
 }
 
-###  Código funcionamiento motor 2 en base al CO2 registrado
+* Código funcionamiento motor 2 en base al CO2 registrado
 // ---------------------------
 // CONFIGURACIÓN INICIAL
 // ---------------------------
@@ -125,7 +125,7 @@ void loop() {
     detenerMotor(MOTOR2_IN1, MOTOR2_IN2);
   }
 
-###  Código movimiento motor 1
+* Código movimiento motor 1
 }
   // Comandos Bluetooth
   if (SerialBT.available()) {
@@ -150,7 +150,7 @@ void loop() {
   delay(2000);  // Refresca datos cada 2 segundos
 }
 
-###  Código alertas temporizadas
+* Código alertas temporizadas
   // Alertas temporizadas
   if (!alerta3h && horas >= 3) {
     SerialBT.println("🌡 Cambiar temperatura a 20°C (3h)");
