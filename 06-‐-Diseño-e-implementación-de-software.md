@@ -15,7 +15,7 @@
 #define DHTTYPE DHT22
 #define MQPIN 32
 #define RL 10.0
-#define R0 10.0  // <- Ajusta este valor tras calibración
+#define R0 10.0  // 
 #define MOTOR1_IN1 21
 #define MOTOR1_IN2 23
 #define MOTOR2_IN1 5
@@ -181,5 +181,6 @@ void loop() {
 <img width="1090" height="460" alt="image" src="https://github.com/user-attachments/assets/472b1166-724c-48a4-a7e2-09b7acc23cc0" />
 <img width="1090" height="484" alt="image" src="https://github.com/user-attachments/assets/013654cd-d30b-47d7-b1fc-b37c746f14a5" />
 * Código Página Web
+
 <img width="564" height="393" alt="image" src="https://github.com/user-attachments/assets/1affd849-5be0-45e0-9135-668df1fad0e3" />
 
