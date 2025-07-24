@@ -32,7 +32,7 @@ Residuos, compost, desechos orgánicos, clasificación, IoT, ESP32, sensores, en
 <img width="740" height="1120" alt="image" src="https://github.com/user-attachments/assets/84914289-f26f-4258-b8fa-909d6c241935" />
 
 ## Imagen del proyecto (banner)
-![Banner](../blob/main/docs/banner.png)
 
+<img width="1800" height="900" alt="image" src="https://github.com/user-attachments/assets/449e8191-c744-4547-9b9a-9ca38c70a1ff" />
 ## Vídeo del Proyecto
-[![Ver en YouTube](https://img.youtube.com/vi/ID_DEL_VIDEO/0.jpg)](https://www.youtube.com/watch?v=ID_DEL_VIDEO)
+[![Ver en YouTube](https://youtu.be/ATlh56I8kEc)
